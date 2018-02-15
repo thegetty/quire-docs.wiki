@@ -34,3 +34,6 @@ This essentially says, that `quire-starter` should use `quire-starter-theme` at 
 
 When using GitHub Desktop, you would got to “File > Add Local Repository ...” twice. First to add `quire-starter` and second to add `quire-starter/themes/quire-starter-theme`. And you would toggle back and forth between them to make commits.
 
+## Issue Tracking
+
+Rather than manage issues across all four Quire repositories, we post [all issues on the main `quire` repository](https://github.com/gettypubs/quire/issues) and tag them with their repository name(s) accordingly.
