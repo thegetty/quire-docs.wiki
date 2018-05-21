@@ -17,7 +17,7 @@ The review of the documentation elements is likely to be performed by reviewers 
 
 ## Review process
 
-We developed a review process—centralized in a Google Docs spreadsheet—that takes into account all the different review areas and types and systematizes the process. 
+We developed a review process—centralized in a [Google Docs spreadsheet](https://docs.google.com/spreadsheets/d/1Ps-JKsvJ3tXU30EOEcGjDiXOva2O1BnHWnwxVEcTOdg/edit?usp=sharing)—that takes into account all the different review areas and types and systematizes the process. 
 
 * There is a checklist to track the tasks of the review areas
 
