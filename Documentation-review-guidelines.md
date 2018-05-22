@@ -17,10 +17,14 @@ The review of the documentation elements is likely to be performed by reviewers 
 
 ## Review process
 
-We developed a review process—centralized in a [Google Docs spreadsheet](https://docs.google.com/spreadsheets/d/1Ps-JKsvJ3tXU30EOEcGjDiXOva2O1BnHWnwxVEcTOdg/edit?usp=sharing)—that takes into account all the different review areas and types and systematizes the process. 
+We developed a review process—centralized in a [Google Docs spreadsheet](https://docs.google.com/spreadsheets/d/1Ps-JKsvJ3tXU30EOEcGjDiXOva2O1BnHWnwxVEcTOdg/edit?usp=sharing)—that takes into account all the different review areas and types and systematizes the process:
 
-* There is a checklist to track the tasks of the review areas
+* Reviewers use a checklist to track each task
 
-* Pages of the documentation are reviewed individually and the spreadsheet has a tab for each page
+* Documentation pages are reviewed individually and the spreadsheet has a tab for each page
 
-* Each task might go through different reviewers
+* Each task might go through different reviewers but some tasks can be completed only by one reviewer, for example editorial reviews
+
+* Reviewers should create a branch to edit each page according to the review tasks. Once edits are complete they are pushed into the `master` branch for review by the documentation authors
+
+* There is a comments column for edits requiring further explanation, the comments column can be also used by reviewers when they ask documentation authors to write additional content  
