@@ -15,4 +15,4 @@ Current and forthcoming work on new features and improvements to Quire will be f
 - [ ] CLI theme handling (start a new project with any theme)
 - [ ] Multi-image zooms
 - [ ] Figure slideshows
-
+- [ ] Offline reading/dowloading
