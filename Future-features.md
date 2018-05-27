@@ -16,3 +16,5 @@ Current and forthcoming work on new features and improvements to Quire will be f
 - [ ] Multi-image zooms
 - [ ] Figure slideshows
 - [ ] Offline reading/dowloading
+- [ ] CSV/JSON export support for Objects
+- [ ] Linux support
