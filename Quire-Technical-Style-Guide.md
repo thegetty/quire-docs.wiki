@@ -1,3 +1,5 @@
+PLEASE NOTE: This style guide is currently in process. Below are some basic development guidelines, but we will be adding here information to help contributors to structure and style their code to best integrate into Quire’s code base.
+
 ## General Practices
 
 To start, first clone the repository. From GitHub Desktop, select “File > Clone Repository ...” choose the corresponding gettypubs/quire repository you want to work on and choose a place on your computer to clone into. 
