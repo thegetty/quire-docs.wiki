@@ -14,11 +14,13 @@
 - Keep in mind that both Level 2 and 3 headings (`##` and `###` in Markdown) are used to create navigation links at the top of every page.
 - When referring to other sections of the documentation use italics and hyperlink that section. 
 
-## Web Specific Guidelines
+## Technical 
 
 - When editing an existing heading, always do a global content search for any links that reference it. Many links are based on heading wording, so when the wording changes, the links break. 
 - The homepage slider publications should appear in alphabetical order. Once a month replace homepage slider images with either the most recent or most impressive catalogues. Don’t include minor catalogues or catalogues that stray from the scholarly. Also try to keep homepage catalogue selection as diverse as possible (i.e., only one exhibition catalogue, only one online exhibition, only one journal, etc.) 
-- Save images as JPGs. Save illustrations with transparency as PNG. 
+- Publication cover images should be taken as screenshots in full-screen mode. Image dimensions should be 900 x 501. 
+- Save images as JPGs. 
+- Save illustrations with transparency as PNG. 
 
 ## Code styling
 
