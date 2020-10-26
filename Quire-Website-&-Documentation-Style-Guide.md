@@ -1,4 +1,4 @@
-## Language and grammar
+## Language & grammar
 
 - File types in text are capitalized (“Markdown”) or all caps when they are an acronym (“PDF”, “YAML”, “EPUB”).
 - YAML has “attributes” and “values.”
@@ -14,7 +14,7 @@
 - Keep in mind that both Level 2 and 3 headings (`##` and `###` in Markdown) are used to create navigation links at the top of every page.
 - When referring to other sections of the documentation use italics and hyperlink that section. 
 
-## Technical 
+## Images & Links
 
 - When editing an existing heading, always do a global content search for any links that reference it. Many links are based on heading wording, so when the wording changes, the links break. 
 - The homepage slider publications should appear in alphabetical order. Once a month replace homepage slider images with either the most recent or most impressive catalogues. Don’t include minor catalogues or catalogues that stray from the scholarly. Also try to keep homepage catalogue selection as diverse as possible (i.e., only one exhibition catalogue, only one online exhibition, only one journal, etc.) 
