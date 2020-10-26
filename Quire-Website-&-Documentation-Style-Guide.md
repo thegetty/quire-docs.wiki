@@ -1,4 +1,4 @@
-## Language & grammar
+## Language & Grammar
 
 - File types in text are capitalized (“Markdown”) or all caps when they are an acronym (“PDF”, “YAML”, “EPUB”).
 - YAML has “attributes” and “values.”
