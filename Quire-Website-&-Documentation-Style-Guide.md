@@ -2,9 +2,8 @@
 
 - File types in text are capitalized (“Markdown”) or all caps when they are an acronym (“PDF”, “YAML”, “EPUB”).
 - YAML has “attributes” and “values.”
-- We prefer “directories” over “folders.”
 - Headings should be short and active. Use “Structure Your Publication” rather than “Publication Structure” or "Structuring Your Publication"
-- When writing about Quire refer to it as a "tool" and not software, platform, or framework. 
+- When writing about Quire, refer to it as a "tool" and not software, platform, or framework. 
 - Use "multiformat" and not multi-format. Multiformat specifically refers to online, print, and E-book. 
 - When used as an adjective before a noun, use "open-source" (with a hyphen). For example, in the sentence "I enjoy using open-source software" the word "open-source" is describing a type of software. When used as a noun, use "open source" (with no hyphen). Avoid using “open-source” as a verb.
 - Avoid the phrase “request access” when discussing beta program. Use either "get access" or "sign-up."
@@ -13,6 +12,10 @@
 
 - Keep in mind that both Level 2 and 3 headings (`##` and `###` in Markdown) are used to create navigation links at the top of every page.
 - When referring to other sections of the documentation use italics and hyperlink that section. 
+
+## Accessibility
+
+- When describing images in the publication showcase, use the publication titles as the alt-text. 
 
 ## Images & Links
 
