@@ -7,6 +7,7 @@
 - Use "multiformat" and not multi-format. Multiformat specifically refers to online, print, and E-book. 
 - When used as an adjective before a noun, use "open-source" (with a hyphen). For example, in the sentence "I enjoy using open-source software" the word "open-source" is describing a type of software. When used as a noun, use "open source" (with no hyphen). Avoid using “open-source” as a verb.
 - Avoid the phrase “request access” when discussing beta program. Use either "get access" or "sign-up."
+- While the term "directory" is most widely used throughout the documentation, it can be used interchangeably with "folder" when appropriate. 
 
 ## Style
 
