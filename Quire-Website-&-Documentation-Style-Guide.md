@@ -6,8 +6,8 @@
 - When writing about Quire, refer to it as a "tool" and not software, platform, or framework. 
 - Use "multiformat" and not multi-format. Multiformat specifically refers to online, print, and E-book. 
 - When used as an adjective before a noun, use "open-source" (with a hyphen). For example, in the sentence "I enjoy using open-source software" the word "open-source" is describing a type of software. When used as a noun, use "open source" (with no hyphen). Avoid using “open-source” as a verb.
-- Avoid the phrase “request access” when discussing beta program. Use either "get access" or "sign-up."
-- While the term "directory" is most widely used throughout the documentation, it can be used interchangeably with "folder" when appropriate. 
+- While the term "directory" is most widely used throughout the documentation, it can be used interchangeably with "folder" when appropriate.
+- When referencing commands on a Mac use hyphens. For example "Command-F" will bring up the search function.   
 
 ## Style
 
@@ -18,11 +18,14 @@
 
 - When describing images in the publication showcase, use the publication titles as the alt-text. 
 
-## Images & Links
+## Links
 
 - When editing an existing heading, always do a global content search for any links that reference it. Many links are based on heading wording, so when the wording changes, the links break. 
+
+## Images
+
 - The homepage slider publications should appear in alphabetical order. Once a month replace homepage slider images with either the most recent or most impressive catalogues. Don’t include minor catalogues or catalogues that stray from the scholarly. Also try to keep homepage catalogue selection as diverse as possible (i.e., only one exhibition catalogue, only one online exhibition, only one journal, etc.) 
-- Publication cover images should be taken as screenshots in full-screen mode. Image dimensions should be 900 x 563. 
+- Publication cover images should be taken as screenshots in full-screen mode with the toolbar removed. Resize the image in photoshop to 900 x 563 pixels. 
 - Save images as JPGs. 
 - Save illustrations with transparency as PNG. 
 
